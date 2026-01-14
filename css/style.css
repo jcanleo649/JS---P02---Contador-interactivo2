@@ -1,0 +1,61 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: #f6f7fb;
+  color: #111;
+}
+
+main {
+  min-height: 100vh;
+  display: grid;
+  place-content: center;
+  gap: 16px;
+  padding: 24px;
+}
+
+#seccion {
+  background: #dbdbdb;
+  border: 1px solid #e6e8ef;
+  border-radius: 14px;
+  padding: 22px;
+  width: min(420px, 95vw);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+}
+
+#contador {
+  font-size: 72px;
+  font-weight: 800;
+  text-align: center;
+  margin: 10px 0 6px;
+}
+
+#botones {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+button {
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid #d9dce7;
+  background: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #b9b9b9;
+}
+#error {
+  min-height: 1.25em; /* Reserva espacio aunque esté vacío */
+  margin: 0;
+  text-align: center;
+  color: #c02626;
+  font-weight: 700;
+}
